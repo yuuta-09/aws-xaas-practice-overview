@@ -22,7 +22,7 @@
 
 | モデル | リポジトリ | 主な AWS サービス | 状態 | 記事 |
 |---|---|---|---|---|
-| IaaS | [bookshelf-iaas](https://github.com/yuuta-09/bookshelf-iaas) | VPC, NAT Gateway, EC2, ALB, Auto Scaling | 構築中 | （準備中） |
+| IaaS | [aws-xaas-practice-iaas](https://github.com/yuuta-09/aws-xaas-practice-iaas) | VPC, NAT Gateway, EC2, ALB, Auto Scaling | 構築中 | （準備中） |
 | PaaS | bookshelf-paas | Elastic Beanstalk | 未着手 | - |
 | CaaS | bookshelf-caas | （未定） | 未着手 | - |
 | FaaS | bookshelf-faas | （未定） | 未着手 | - |
