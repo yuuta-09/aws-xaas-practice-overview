@@ -7,14 +7,15 @@
 
 ## アプリ：蔵書管理API
 
-本を登録・検索する簡易 REST API です。どの構成でも同じ仕様で動かします。
+本を登録・一覧・削除する簡易 REST API です。どの構成でも同じ仕様で動かします。
 
 | メソッド | パス | 内容 |
 |---|---|---|
-| `POST` | `/books` | 書籍登録（ISBN から Google Books API でタイトル・著者を自動補完） |
-| `GET` | `/books` | 一覧取得 |
-| `GET` | `/books/{id}` | 詳細取得 |
-| `DELETE` | `/books/{id}` | 削除 |
+| `POST` | `/api/v1/books` | 書籍登録（ISBN から Google Books API でタイトル・著者を自動補完） |
+| `GET` | `/api/v1/books` | 一覧取得 |
+| `GET` | `/api/v1/books/{id}` | 詳細取得 |
+| `DELETE` | `/api/v1/books/{id}` | 削除 |
+| `GET` | `/api/health` | ヘルスチェック |
 
 登録時に外部 API（Google Books API）を呼ぶため、どの構成でも「アプリから外部へ通信する経路」をどう用意するかが論点になります。
 
